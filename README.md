@@ -46,6 +46,7 @@ Scalable multi-agent civic platform for complaint clustering and crisis detectio
 ## 📬 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jatinyadav007-blue?style=flat&logo=linkedin)](https://linkedin.com/in/jatinyadav007)
+[![HuggingFace](https://img.shields.io/badge/HuggingFace-Jatin997-yellow?style=flat&logo=huggingface)](https://huggingface.co/Jatin997)
 [![Email](https://img.shields.io/badge/Email-yadavjatin2006@gmail.com-red?style=flat&logo=gmail)](mailto:yadavjatin2006@gmail.com)
 
 ---
