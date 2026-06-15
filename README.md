@@ -51,4 +51,4 @@ Scalable multi-agent civic platform for complaint clustering and crisis detectio
 
 ---
 
-*Currently building agentic AI systems and exploring LLM fine-tuning for domain-specific reasoning.*
+*Currently building agentic AI systems and exploring LLM fine-tuning for domain-specific reasoning. Open to AI/ML Engineer and Research roles — 2027 graduate.*
